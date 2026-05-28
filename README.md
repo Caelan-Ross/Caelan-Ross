@@ -1,19 +1,28 @@
-<div align="center"> 
-  <h1>Hi There 👋</h1>
-  <p>I'm Caelan Ross, and I am a Web Developer @FirstCanadian</p>
-  <h3>🌱 History</h3>
-  <a href="https://ext.ualberta.ca/enroll/webdev" style="color: inherit;text-decoration: none; ">University of Alberta - Full Stack Web Development</a>
-  <p>CreativeMITE - Junior Full Stack Web Developer, March 2021 > November 2023</p>
-  <h3>📌 Current</h3>
-  <p>First Canadian Insurance Group - Web Developer, Febuary 2024 > Present</p>
-  <h3>🌐 Languages</h3>
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=git,css,html,js,jquery,cs,dotnet,ts,nextjs,react,perl,py,mysql,md" />
-  </a>
-  <h3>🔧 Tools</h3>
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=github,bitbucket,discord,bots,netlify,npm,yarn,ps,postman,pycharm,visualstudio,vscode" />
-  </a>
+<div align="center">
+
+<h1>Caelan Ross</h1>
+<p>Full Stack Developer @ First Canadian Insurance</p>
+
+<h3>About</h3>
+<p>I build and maintain full-stack web applications, working across modern TypeScript/Next.js systems and legacy Perl/CGI environments. I care about clean architecture, practical solutions, and shipping things that work.</p>
+
+<h3>Experience</h3>
+<p>First Canadian Insurance Group — Full Stack Developer, February 2024 – Present</p>
+<p>CreativeMITE — Junior Full Stack Developer, March 2021 – November 2023</p>
+
+<h3>Education</h3>
+<a href="https://ext.ualberta.ca/enroll/webdev">University of Alberta — Full Stack Web Development Diploma</a>
+
+<h3>Languages & Frameworks</h3>
+<a href="https://skillicons.dev">
+  <img src="https://skillicons.dev/icons?i=ts,js,nextjs,react,cs,dotnet,perl,py,html,css,mysql" />
+</a>
+
+<h3>Tools & Platforms</h3>
+<a href="https://skillicons.dev">
+  <img src="https://skillicons.dev/icons?i=docker,github,bitbucket,vscode,visualstudio,postman,linux,npm" />
+</a>
+
 </div>
 
 
