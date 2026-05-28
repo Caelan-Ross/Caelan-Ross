@@ -4,7 +4,7 @@
 <p>Full Stack Developer @ First Canadian Insurance</p>
 
 <h3>About</h3>
-<p>I build and maintain full-stack web applications, working across modern TypeScript/Next.js systems and legacy Perl/CGI environments. I care about clean architecture, practical solutions, and shipping things that work.</p>
+<p>I build and maintain full-stack web applications, working across modern TypeScript/Next.js systems and legacy Perl/CGI environments. <br/>I care about clean architecture, practical solutions, and shipping things that work.</p>
 
 <h3>Experience</h3>
 <p>First Canadian Insurance Group — Full Stack Developer, February 2024 – Present</p>
